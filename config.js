@@ -7,3 +7,9 @@ const CONFIG = {
         "https://i.ytimg.com/vi/-VCz0boJHq4/maxresdefault.jpg"
     ]
 }
+
+class Geme{
+    constructor(){
+        this.ID = 10;
+    }
+}

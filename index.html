@@ -4,25 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <!-- <link rel="stylesheet" href="styles.css"> -->
-    
+
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="container">
         <div class="img-container" id="imgConteiner">
-            <img src="" class="img-thumbnail" id="mainImage" alt="">
+            <img src="" class="img-thumbnail border-0 shadow-sm" id="mainImage" alt="">
         </div>
+        <div class="count-container">
+            <samp id="count">1/4</samp>
+        </div>
+
         <div class="controller-container" id="controllerContainer">
-            <button class="btn btn-secondary" id="left">⬅️</button>
-            <button class="btn btn-secondary" id="select">✅</button>
-            <button class="btn btn-secondary" id="right">➡️</button>
-            <samp id="count"></samp>
+            <button class="btn btn-danger shadow" id="left">⬅️</button>
+            <button class="btn btn-success shadow" id="select">✅</button>
+            <button class="btn btn-warning shadow" id="start">▶️</button>
+            <button class="btn btn-primary shadow" id="right">➡️</button>
         </div>
     </div>
+
     <script src="config.js"></script>
     <script src="script.js"></script>
-    
-    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
     <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
 </body>
 </html>
